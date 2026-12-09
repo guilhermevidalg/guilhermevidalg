@@ -1,6 +1,6 @@
 # Oi, eu sou o Guilherme 👋
 
-Estudante de **Ciência da Computação na UERJ** (Rio de Janeiro), em busca do meu **primeiro estágio** em dados, automação e desenvolvimento.
+Estudante de **Ciência da Computação na UERJ** (Rio de Janeiro)
 
 Aprendo construindo: meus projetos resolvem problemas reais, rodam sozinhos e são validados com testes.
 
